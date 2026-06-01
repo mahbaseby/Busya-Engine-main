@@ -1,9 +1,10 @@
 <img src="images/logo.png" /><br>
-<img width=600 src="images/2026-06-01_21-16.png" /><br>
-<img width=600 src="images/2026-06-01_21-48.png" /><br>
-<img width=600 src="images/2026-06-01_21-48_1.png" /><br>
 
 # Busya Engine
+
+| <a href="docs/compile.md">Как скомпилировать</a> | <a href="docs/literature.md">Литература</a> | <a href="docs/codingstyle.md">Как оформлять код</a> | <a href="TODO.md">Список того что еще надо сделать в движке</a> |
+<br>
+| <a href="Busya-3D/">3D редактор моделей</a> |
 
 
 Busya Engine (ранее MB2 Engine, BitLoom Engine) —
@@ -33,7 +34,9 @@ Debian 13) и Windows (проверено на Windows 10).</p>
 <p align="center" style="line-height: 100%; margin-top: 0.42cm; margin-bottom: 0.21cm; page-break-after: avoid">
 <hr>
 
-<a href="Busya-3D/">3D редактор моделей</a>
+<img width=600 src="images/2026-06-01_21-16.png" /><br>
+<img width=600 src="images/2026-06-01_21-48.png" /><br>
+<img width=600 src="images/2026-06-01_21-48_1.png" /><br>
 
 <hr>
 </p>
@@ -109,13 +112,14 @@ Debian 13) и Windows (проверено на Windows 10).</p>
 
 <hr>
 
-<a href="docs/compile.md">Как скомпилировать</a>
+Системные требования:
 
-<a href="docs/literature.md">Литература</a>
+- 4 ГБ ОЗУ
 
-<a href="docs/codingstyle.md">Как оформлять код</a>
+- Видеокарта с поддержкой OpenGL 4.3> и Vulkan 1.4>
 
-<a href="TODO.md">Список того что еще надо сделать в движке</a>
-<!-- <a href="docs/gameideas.md">Идеи для игр</a>
+- Двухядерный> процессор
 
-<a href="https://github.com/mahbaseby/gamescript">Репозиторий скриптового языка для создания модов *Game Script*</a> -->
+- 500 мегабайт дискового пространства
+
+- Windows или Linux
