@@ -6,7 +6,7 @@
 
 Долбанный гитхаб своей двухфакторкой поломал возможность входа в пользователя через git а это частный репозиторий так что
 
-<img width="1217" height="708" alt="image" src="https://github.com/user-attachments/assets/5be60227-cad7-4ae7-a95e-3632c9d3aaf9" />
+<img width="1217" height="708" alt="image" src="1.png" />
 
 2. Зайти в директорию проекта 
 
@@ -90,7 +90,7 @@ pacman -S mingw-w64-ucrt-x86_64-gcc make mingw-w64-ucrt-x86_64-sdl3 mingw-w64-uc
 
 Вот так это все должно выглядить
 
-<img width="1541" height="829" alt="изображение" src="https://github.com/user-attachments/assets/61776b2b-dbc1-4abf-8c7a-ceecbe566ede" />
+<img width="1541" height="829" alt="изображение" src="2.png" />
 
 а теперь назад в тот терминальчик ................
 
